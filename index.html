@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Al-Tarbiyyah School System (ATSS) — Haripur</title>
+<meta name="claude:search" content="A bilingual English and Urdu school website with home, about, campuses, classes and subjects, admissions enquiry form, gallery and contact sections. Deep blue and sun-gold design with the school logo, mobile menu and an install app option. A school homepage template.">
+<meta name="description" content="Al-Tarbiyyah School System, Haripur KPK — Playgroup to Grade 10. Girls, Boys and Montessori campuses. Admissions open.">
+<meta name="theme-color" content="#1e3a8a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta property="og:title" content="Al-Tarbiyyah School System (ATSS)">
+<meta property="og:description" content="ہر بچہ مستقبل کا ستارہ — Playgroup to Grade 10, Haripur KPK">
+<meta property="og:image" content="assets/icon-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="config.js"></script>
+</head>
+<body>
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a href="#home" class="brand"><img data-logo alt="logo"><span><b data-t="name"></b><small data-t="slogan" class="ur-font"></small></span></a>
+    <nav class="links" id="links"></nav>
+    <div class="nav-actions">
+      <button class="lang" id="langBtn" aria-label="Language">اردو</button>
+      <button class="menu" id="menuBtn" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="sun"></div><div class="blob b1"></div><div class="blob b2"></div>
+    <div class="wrap hero-in">
+      <div class="hero-text">
+        <span class="pill" data-t="hero.tag"></span>
+        <h1 data-t="hero.title"></h1>
+        <p data-t="hero.text"></p>
+        <div class="btns">
+          <a href="#admissions" class="btn btn-sun" data-ui="apply"></a>
+          <a class="btn btn-ghost" data-wa data-ui="whatsapp"></a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="ring"><span class="dot"></span><img data-logo alt="logo"></div>
+        <div class="hero-name ur-font" data-t="name" data-lang="ur"></div>
+        <div class="hero-slogan ur-font" data-t="slogan" data-lang="ur"></div>
+      </div>
+    </div>
+    <div class="wrap stats" id="stats"></div>
+  </section>
+
+  <section class="sec" id="about">
+    <div class="wrap two">
+      <div>
+        <span class="kicker" data-ui="aboutK"></span>
+        <h2 data-t="about.title"></h2>
+        <p class="lead" data-t="about.text"></p>
+      </div>
+      <div class="points" id="points"></div>
+    </div>
+  </section>
+
+  <section class="sec tint" id="campuses">
+    <div class="wrap">
+      <div class="head"><span class="kicker" data-ui="campK"></span><h2 data-ui="campT"></h2></div>
+      <div class="grid3" id="campusList"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="classes">
+    <div class="wrap">
+      <div class="head"><span class="kicker" data-ui="classK"></span><h2 data-ui="classT"></h2></div>
+      <div class="grid4" id="classList"></div>
+    </div>
+  </section>
+
+  <section class="sec dark" id="admissions">
+    <div class="wrap two">
+      <div>
+        <span class="kicker light" data-ui="admK"></span>
+        <h2 data-ui="admT"></h2>
+        <ol class="steps" id="steps"></ol>
+        <p class="muted" data-t="admissions.session"></p>
+      </div>
+      <form class="form" id="admForm">
+        <h3 data-ui="formT"></h3>
+        <label><span data-ui="fChild"></span><input name="child" required></label>
+        <label><span data-ui="fParent"></span><input name="parent" required></label>
+        <div class="row2">
+          <label><span data-ui="fClass"></span><select name="cls" id="clsSel" required></select></label>
+          <label><span data-ui="fCampus"></span><select name="campus" id="campSel"></select></label>
+        </div>
+        <label><span data-ui="fPhone"></span><input name="phone" type="tel" inputmode="tel" required></label>
+        <button class="btn btn-sun full" type="submit" data-ui="send"></button>
+        <small class="muted" data-ui="formNote"></small>
+      </form>
+    </div>
+  </section>
+
+  <section class="sec" id="news">
+    <div class="wrap">
+      <div class="head"><span class="kicker" data-ui="newsK"></span><h2 data-ui="newsT"></h2></div>
+      <div class="news-grid">
+        <div class="news-list" id="newsList"></div>
+        <div class="dl-box"><h3 data-ui="dlT"></h3><div id="dlList"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec tint" id="portal">
+    <div class="wrap">
+      <div class="head"><span class="kicker" data-ui="porK"></span><h2 data-ui="porT"></h2></div>
+      <div class="portal" id="portalList"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="gallery">
+    <div class="wrap">
+      <div class="head"><span class="kicker" data-ui="galK"></span><h2 data-ui="galT"></h2></div>
+      <div class="gallery" id="galList"></div>
+    </div>
+  </section>
+
+  <section class="sec tint" id="contact">
+    <div class="wrap two">
+      <div>
+        <span class="kicker" data-ui="conK"></span>
+        <h2 data-ui="conT"></h2>
+        <div class="contact-list" id="contactList"></div>
+      </div>
+      <iframe class="map" id="map" loading="lazy" title="map" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="brand"><img data-logo alt="logo"><span><b data-t="name"></b><small data-t="slogan" class="ur-font"></small></span></div>
+    <div class="foot-campus" id="footCampus"></div>
+    <div class="foot-copy">© <span id="yr"></span> <span data-t="name"></span></div>
+  </div>
+</footer>
+
+<a class="wa-float" data-wa aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+
+<div class="install" id="installBar" hidden>
+  <img data-logo alt="">
+  <div><b data-ui="instT"></b><small id="instMsg" data-ui="instS"></small></div>
+  <button class="btn btn-sun sm" id="installBtn" data-ui="install"></button>
+  <button class="x" id="installX" aria-label="close">×</button>
+</div>
+
+<div class="theme-box" id="themeBox">
+  <button class="theme-btn" id="themeBtn" aria-label="Theme colours"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.5-.8 1.2-1.6-.4-1-.1-2.4 1.6-2.4H17a4 4 0 0 0 4-4c0-5.5-4-10-9-10Z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10" cy="7" r="1.2"/><circle cx="15" cy="7.5" r="1.2"/></svg></button>
+  <div class="theme-list" id="themeList"></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
